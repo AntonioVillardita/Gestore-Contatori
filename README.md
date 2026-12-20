@@ -66,7 +66,7 @@ It only becomes visible after clicking the **"CALCULATE"** button, appearing nex
 
 ## Installation
 
-**Python v3.7 or later is required.**
+**Python v3.7 or later is required.**  
 [Update](https://www.python.org/downloads/)
 
 **Update PIP:**
