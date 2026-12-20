@@ -5,49 +5,90 @@
 
 ![](preview%203.png)
 
-# Gestore Contatori
+# LAN Gaming Timer Manager
 
-## Descrizione
+## Description
 
-Primo progetto della mia vita una volta entrato nel mondo del coding (Prima in Javascript e poi in Python).
-Progetto che nasce dall'esigenza di un amico, che in quanto proprietario di un negozio con sala LAN, aveva bisogno di qualcosa che lo aiutasse a gestire ogni situazione per cliente, in base al caso di utilizzo e al prezzo prestabilito, con "Nome Cliente", "Tempo trascorso" che cambia colore in base al tempo trascorso ed un pannello di controllo con tasti compreso quello per calcolare il prezzo finale.  
-In parte fatto con IA, ma sempre con la mia totale supervisione al codice.
+My very first project after entering the world of coding, initially experimenting with JavaScript and later moving on to Python.
 
-## Esempio d'Utilizzo
+The project originated from a friend's needs. As the owner of a LAN gaming café, he needed a tool to manage different customer sessions depending on the selected service and its predefined pricing.
 
-Il Software ***all'avvio*** si presenta con ***un solo tasto "NUOVO"*** dove ***cliccando*** puoi aprire ***infiniti "Contatori"***.  
-I "**Contatori**" sono disposti in ***righe***, e sono composti da ***vari elementi*** tra cui:
+The application was designed to manage customer names, track elapsed time with dynamic color indicators, and provide a control panel with dedicated buttons, including one to calculate the final price.
 
-- **Barra d'Inserimento**:
-    - Si può inserire il ***nome***, ***cognome*** o ***qualsiasi*** cosa ***testualmente*** per ***identificare il cliente o gruppo***.
-- **Cronometro**:
-    - Mostra il ***tempo trascorso*** in ***hh:mm:ss*** dal click sul ***tasto "AVVIA"***, dove ***da 0*** parte **bianco**, poi ***fino ai 30 minuti*** diventa **verde**, ***dai 30 ai 45*** diventa ***arancione*** mentre ***dai 60 (1h) in poi*** diventa **rosso**.
-- **Pannello di Controllo**:
-    - **Tasto "AVVIA"** che ***dopo il click*** diventa **"PAUSA"** che ***dopo la Pausa*** diventa **"RIPRENDI"**.
-- **Menù Modalità**:
-    - Un ***menù a tendina*** che mostra le 3 ***postazioni predefinite***, che serve per ***indicare il TIPO di SERVIZIO*** scelto dal cliente, annesso il ***prezzo in €/Min*** prestabilito di default dal cliente.
-- **Tasto Calcola**:
-    - Il **tasto "CALCOLA"** si può cliccare in ***qualunque momento*** per calcolare e mostrare ***in € il Prezzo Finale*** (€0,00).
-- **Display Prezzo**:
-    - **All'avvio dell'App** di default ***NON viene mostrato*** ma ***SOLO dopo il click*** del **tasto "CALCOLA"** ***accanto*** a quest'ultimo.
+Partially developed with AI assistance, but always under my full supervision and with my direct involvement in the code.
 
-## Installazione
+## Usage example
 
-**È richiesta la versione minima v3.7 di Python.**  
-[Aggiorna](https://www.python.org/downloads/)
+When launched, the application initially displays a single **"NEW"** button. Clicking it allows you to create an unlimited number of independent timers.
 
-**Installa il Framework grafico moderno da terminale:**  
+Each timer is displayed in a row and consists of several components:
 
+**1. Customer Identification**
+
+An input field where you can enter a first name, last name, or any other text to identify an individual customer or group.
+
+**2. Stopwatch**
+
+Displays the elapsed time in `hh:mm:ss` format, starting from the moment the **"START"** button is pressed.
+
+The timer's text color changes dynamically according to the elapsed time:
+
+- **White:** Initial state, starting from 0.
+- **Green:** Up to 30 minutes.
+- **Orange:** Between 30 and 45 minutes.
+- **Red:** From 60 minutes (1 hour) onwards.
+
+**3. Control Panel**
+
+A dedicated button that changes its label and functionality depending on the current timer state:
+
+- **START:** Starts the timer.
+- **PAUSE:** Pauses the timer.
+- **RESUME:** Resumes the timer after pausing.
+
+**4. Service Mode Menu**
+
+A dropdown menu containing three predefined service options (workstations).
+
+Each option represents the type of service selected by the customer and has a predefined price per minute (€/min), configurable by the owner.
+
+**5. Calculate Button**
+
+The **"CALCULATE"** button can be pressed at any time to calculate the current session cost.
+
+The result is displayed in euros using the `€0.00` format.
+
+**6. Price Display**
+
+The price display is hidden by default when the application starts.
+
+It only becomes visible after clicking the **"CALCULATE"** button, appearing next to it and showing the calculated final amount.
+
+## Installation
+
+**Python v3.7 or later is required.**
+[Update](https://www.python.org/downloads/)
+
+**Update PIP:**
+
+```bash
+python -m pip install --upgrade pip
 ```
+
+**Install the CustomTkinter Framework:**
+
+```bash
 pip install customtkinter
 ```
 
-**Se ce l'hai già, aggiornala con:**
-```
-pip install customtkinter --upgrade
+**If you already have it installed, update it using:**
+
+```bash
+pip install --upgrade customtkinter
 ```
 
-**Installa anche la Libreria "Pillow" per inserire il Tuo logo:**
-```
-pip install pillow
+**Install the Pillow library to support Custom Images and Logos:**
+
+```bash
+pip install Pillow
 ```
